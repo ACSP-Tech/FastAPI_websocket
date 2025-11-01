@@ -23,5 +23,3 @@ configure_cors(app)
 
 #including router with versioning
 app.include_router(momentum.router)
-
-
